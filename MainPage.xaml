@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadaniemaui4._4.MainPage">
+
+	<ScrollView>
+		<VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+			<Label Text="Kalkulator" 
+                   FontSize="28" 
+                   HorizontalOptions="Center" />
+
+			<Label Text="Pierwsza liczba:" />
+			<Entry x:Name="number1Entry" Keyboard="Numeric" />
+
+			<Label Text="Druga liczba:" />
+			<Entry x:Name="number2Entry" Keyboard="Numeric" />
+
+			<StackLayout Orientation="Horizontal" 
+                         Spacing="10" 
+                         HorizontalOptions="Center">
+				<Button Text="+" Clicked="OnAddClicked" WidthRequest="60" />
+				<Button Text="–" Clicked="OnSubtractClicked" WidthRequest="60" />
+				<Button Text="×" Clicked="OnMultiplyClicked" WidthRequest="60" />
+				<Button Text="÷" Clicked="OnDivideClicked" WidthRequest="60" />
+			</StackLayout>
+
+			<Label x:Name="resultLabel" 
+                   FontSize="24" 
+                   HorizontalOptions="Center" />
+
+			<Label x:Name="errorLabel" 
+                   TextColor="Red" 
+                   HorizontalOptions="Center" />
+
+		</VerticalStackLayout>
+	</ScrollView>
+
+</ContentPage>
